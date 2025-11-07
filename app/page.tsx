@@ -115,30 +115,141 @@ export default function Home() {
           ))}
         </div>
 
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          <div className="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+            <h2 className="mb-4 text-xl font-semibold text-black dark:text-zinc-50">
+              Quick Workflow
+            </h2>
+            <div className="space-y-2 font-mono text-sm">
+              <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
+                <span className="text-zinc-400">1.</span>
+                <code>git status</code>
+                <span className="text-zinc-500"># Check what changed</span>
+              </div>
+              <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
+                <span className="text-zinc-400">2.</span>
+                <code>git add .</code>
+                <span className="text-zinc-500"># Stage changes</span>
+              </div>
+              <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
+                <span className="text-zinc-400">3.</span>
+                <code>git commit -m "message"</code>
+                <span className="text-zinc-500"># Commit changes</span>
+              </div>
+              <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
+                <span className="text-zinc-400">4.</span>
+                <code>git push</code>
+                <span className="text-zinc-500"># Push to remote</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
         <div className="mt-12 rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
-          <h2 className="mb-4 text-xl font-semibold text-black dark:text-zinc-50">
-            Quick Workflow
+          <h2 className="mb-6 text-xl font-semibold text-black dark:text-zinc-50">
+            Git Hosting Providers
           </h2>
-          <div className="space-y-2 font-mono text-sm">
-            <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
-              <span className="text-zinc-400">1.</span>
-              <code>git status</code>
-              <span className="text-zinc-500"># Check what changed</span>
+          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+            <div className="rounded border border-zinc-200 p-4 dark:border-zinc-800">
+              <h3 className="mb-2 font-semibold text-black dark:text-zinc-50">
+                GitHub
+              </h3>
+              <p className="mb-3 text-sm text-zinc-600 dark:text-zinc-400">
+                The world's largest code hosting platform. Free for public repos, paid plans for private repos and teams.
+              </p>
+              <a
+                href="https://github.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-medium text-blue-600 hover:underline dark:text-blue-400"
+              >
+                github.com →
+              </a>
             </div>
-            <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
-              <span className="text-zinc-400">2.</span>
-              <code>git add .</code>
-              <span className="text-zinc-500"># Stage changes</span>
+
+            <div className="rounded border border-zinc-200 p-4 dark:border-zinc-800">
+              <h3 className="mb-2 font-semibold text-black dark:text-zinc-50">
+                GitLab
+              </h3>
+              <p className="mb-3 text-sm text-zinc-600 dark:text-zinc-400">
+                Open-core platform with built-in CI/CD, issue tracking, and DevOps tools. Free tier available.
+              </p>
+              <a
+                href="https://gitlab.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-medium text-blue-600 hover:underline dark:text-blue-400"
+              >
+                gitlab.com →
+              </a>
             </div>
-            <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
-              <span className="text-zinc-400">3.</span>
-              <code>git commit -m "message"</code>
-              <span className="text-zinc-500"># Commit changes</span>
+
+            <div className="rounded border border-zinc-200 p-4 dark:border-zinc-800">
+              <h3 className="mb-2 font-semibold text-black dark:text-zinc-50">
+                Bitbucket
+              </h3>
+              <p className="mb-3 text-sm text-zinc-600 dark:text-zinc-400">
+                Atlassian's Git hosting with Jira and Trello integration. Free for small teams.
+              </p>
+              <a
+                href="https://bitbucket.org"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-medium text-blue-600 hover:underline dark:text-blue-400"
+              >
+                bitbucket.org →
+              </a>
             </div>
-            <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
-              <span className="text-zinc-400">4.</span>
-              <code>git push</code>
-              <span className="text-zinc-500"># Push to remote</span>
+
+            <div className="rounded border border-zinc-200 p-4 dark:border-zinc-800">
+              <h3 className="mb-2 font-semibold text-black dark:text-zinc-50">
+                Azure DevOps
+              </h3>
+              <p className="mb-3 text-sm text-zinc-600 dark:text-zinc-400">
+                Microsoft's platform with Git repos, CI/CD pipelines, and project management tools.
+              </p>
+              <a
+                href="https://azure.microsoft.com/services/devops"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-medium text-blue-600 hover:underline dark:text-blue-400"
+              >
+                azure.microsoft.com →
+              </a>
+            </div>
+
+            <div className="rounded border border-zinc-200 p-4 dark:border-zinc-800">
+              <h3 className="mb-2 font-semibold text-black dark:text-zinc-50">
+                Gitea
+              </h3>
+              <p className="mb-3 text-sm text-zinc-600 dark:text-zinc-400">
+                Self-hosted Git service with a lightweight, open-source design. Easy to deploy.
+              </p>
+              <a
+                href="https://gitea.io"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-medium text-blue-600 hover:underline dark:text-blue-400"
+              >
+                gitea.io →
+              </a>
+            </div>
+
+            <div className="rounded border border-zinc-200 p-4 dark:border-zinc-800">
+              <h3 className="mb-2 font-semibold text-black dark:text-zinc-50">
+                SourceForge
+              </h3>
+              <p className="mb-3 text-sm text-zinc-600 dark:text-zinc-400">
+                One of the oldest code hosting platforms, focused on open-source projects.
+              </p>
+              <a
+                href="https://sourceforge.net"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sm font-medium text-blue-600 hover:underline dark:text-blue-400"
+              >
+                sourceforge.net →
+              </a>
             </div>
           </div>
         </div>
