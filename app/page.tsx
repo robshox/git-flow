@@ -78,6 +78,16 @@ export default function Home() {
     },
   ];
 
+  const commitTypes = [
+    { type: "feat", desc: "A new feature" },
+    { type: "fix", desc: "A bug fix" },
+    { type: "refactor", desc: "Code improvement without behavior change" },
+    { type: "docs", desc: "Documentation change" },
+    { type: "style", desc: "Formatting or stylistic change" },
+    { type: "test", desc: "Add or update tests" },
+    { type: "chore", desc: "Maintenance, tooling, config changes" },
+  ];
+
   return (
     <div className="min-h-screen bg-zinc-50 font-sans dark:bg-black">
       <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
@@ -115,31 +125,80 @@ export default function Home() {
           ))}
         </div>
 
-        <div className="mt-12 rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          <div className="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+            <h2 className="mb-4 text-xl font-semibold text-black dark:text-zinc-50">
+              Quick Workflow
+            </h2>
+            <div className="space-y-2 font-mono text-sm">
+              <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
+                <span className="text-zinc-400">1.</span>
+                <code>git status</code>
+                <span className="text-zinc-500"># Check what changed</span>
+              </div>
+              <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
+                <span className="text-zinc-400">2.</span>
+                <code>git add .</code>
+                <span className="text-zinc-500"># Stage changes</span>
+              </div>
+              <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
+                <span className="text-zinc-400">3.</span>
+                <code>git commit -m "message"</code>
+                <span className="text-zinc-500"># Commit changes</span>
+              </div>
+              <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
+                <span className="text-zinc-400">4.</span>
+                <code>git push</code>
+                <span className="text-zinc-500"># Push to remote</span>
+              </div>
+            </div>
+          </div>
+
+          <div className="rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+            <h2 className="mb-4 text-xl font-semibold text-black dark:text-zinc-50">
+              Commit Types
+            </h2>
+            <div className="space-y-2">
+              {commitTypes.map((item, idx) => (
+                <div key={idx} className="flex items-start gap-2">
+                  <code className="font-mono text-sm font-medium text-zinc-900 dark:text-zinc-100">
+                    {item.type}
+                  </code>
+                  <span className="text-sm text-zinc-600 dark:text-zinc-400">
+                    — {item.desc}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-6 rounded-lg border border-zinc-200 bg-white p-6 shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
           <h2 className="mb-4 text-xl font-semibold text-black dark:text-zinc-50">
-            Quick Workflow
+            Commit Message Format (Conventional Commits)
           </h2>
-          <div className="space-y-2 font-mono text-sm">
-            <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
-              <span className="text-zinc-400">1.</span>
-              <code>git status</code>
-              <span className="text-zinc-500"># Check what changed</span>
-            </div>
-            <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
-              <span className="text-zinc-400">2.</span>
-              <code>git add .</code>
-              <span className="text-zinc-500"># Stage changes</span>
-            </div>
-            <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
-              <span className="text-zinc-400">3.</span>
-              <code>git commit -m "message"</code>
-              <span className="text-zinc-500"># Commit changes</span>
-            </div>
-            <div className="flex items-center gap-2 text-zinc-700 dark:text-zinc-300">
-              <span className="text-zinc-400">4.</span>
-              <code>git push</code>
-              <span className="text-zinc-500"># Push to remote</span>
-            </div>
+          
+          <div className="mb-6">
+            <h3 className="mb-2 text-sm font-semibold text-black dark:text-zinc-50">Example:</h3>
+            <code className="block rounded bg-zinc-100 p-3 font-mono text-sm text-zinc-900 dark:bg-zinc-800 dark:text-zinc-100">
+              feat(auth): add JWT-based login endpoint
+              <br />
+              <br />
+              Implements user login using JWT for session handling.
+              <br />
+              Updates validation and error responses to improve reliability.
+            </code>
+          </div>
+
+          <div className="space-y-2">
+            <h3 className="text-sm font-semibold text-black dark:text-zinc-50">Rules:</h3>
+            <ul className="ml-4 list-disc space-y-1 text-sm text-zinc-600 dark:text-zinc-400">
+              <li>Write in present-tense, imperative mood (e.g., "add", "fix", "update")</li>
+              <li>Keep the subject line under 72 characters</li>
+              <li>Start with a type, optionally followed by a scope, then a colon and a short summary</li>
+              <li>Include a blank line, then an optional detailed explanation of why the change was made</li>
+              <li>Avoid emojis, filler words, and redundant phrases</li>
+            </ul>
           </div>
         </div>
       </main>
