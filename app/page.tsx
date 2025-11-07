@@ -295,6 +295,43 @@ export default function Home() {
               ))}
             </div>
           </div>
+
+          {/* Call to Action */}
+          <div className="mt-12 mb-16 overflow-hidden rounded-2xl bg-gradient-to-br from-purple-600 via-blue-600 to-cyan-600 p-[2px] shadow-2xl shadow-purple-500/30 transition-all duration-300 hover:shadow-purple-500/40">
+            <div className="relative rounded-2xl bg-white p-10 dark:bg-slate-900">
+              <div className="absolute inset-0 bg-gradient-to-br from-purple-500/10 via-blue-500/10 to-cyan-500/10 dark:from-purple-500/20 dark:via-blue-500/20 dark:to-cyan-500/20"></div>
+              <div className="absolute right-0 top-0 h-40 w-40 translate-x-16 -translate-y-16 rounded-full bg-gradient-to-br from-purple-400/30 to-blue-400/30 blur-3xl"></div>
+              
+              <div className="relative text-center">
+                <div className="mb-4 inline-flex items-center gap-2 rounded-full bg-white/20 px-4 py-2 text-sm font-medium text-white backdrop-blur-sm dark:bg-white/10">
+                  <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                  </svg>
+                  Learn to Build Apps with AI
+                </div>
+                
+                <h2 className="mb-4 text-3xl font-bold text-slate-900 dark:text-slate-50 sm:text-4xl">
+                  Ready to Build Apps Without Writing Code?
+                </h2>
+                
+                <p className="mx-auto mb-8 max-w-2xl text-lg leading-relaxed text-slate-600 dark:text-slate-300">
+                  Learn how to build powerful applications using AI tools and techniques. No coding experience required—just creativity and the right guidance.
+                </p>
+                
+                <a
+                  href="https://switchdimension.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group inline-flex items-center gap-3 rounded-xl bg-gradient-to-r from-purple-600 to-blue-600 px-8 py-4 text-lg font-semibold text-white shadow-lg shadow-purple-500/30 transition-all duration-300 hover:scale-105 hover:shadow-xl hover:shadow-purple-500/40"
+                >
+                  <span>Explore Switch Dimension</span>
+                  <svg className="h-5 w-5 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
         </main>
       </div>
     </div>
